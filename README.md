@@ -1,6 +1,7 @@
 # Video Reviewer Tool
 
-Here is the link:[ https://reallamona.github.io/video-reviewer-tool/](url)
+Here is the link:
+[ https://reallamona.github.io/video-reviewer-tool/](url)
 
 This tool is primarily used for personal research, as it was customized to my preferences. 
 
