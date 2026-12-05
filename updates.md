@@ -4,7 +4,6 @@
 - Screenshot editing + export notes as .txt files
 - Jump to exact frame number button
 - Add custom names to screenshots
-- Add a mute video button
 
 ## Completed:
 
